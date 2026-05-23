@@ -1,0 +1,182 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: SheikahRegister
+meta:
+  id: wrk_2cfa64cfbb7b4f72b1501966094dc6b9
+  created: 1779517330938
+  modified: 1779517330938
+  description: ""
+collection:
+  - url: http://localhost:8080/api/specimens
+    name: New Request
+    meta:
+      id: req_9f56fe59aed04ac89eed510e0a1d711f
+      created: 1779517346888
+      modified: 1779517462484
+      isPrivate: false
+      description: ""
+      sortKey: -1779517346888
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Bokoblin",
+          "region": "Faron",
+          "dangerLevel": 3,
+          "isFriendly": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/specimens?page=0&size=5&sortBy=name&sortOrder=asc
+    name: New Request
+    meta:
+      id: req_6f31fd24e265488f8cc79f5b5f076400
+      created: 1779517389223
+      modified: 1779517404267
+      isPrivate: false
+      description: ""
+      sortKey: -1779517389223
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/specimens/89bb4e20-add1-43d5-ba0d-109effd45a71
+    name: New Request
+    meta:
+      id: req_26a42aa0a9ff41c3bee04c8bf922bfcb
+      created: 1779517425947
+      modified: 1779517448559
+      isPrivate: false
+      description: ""
+      sortKey: -1779517425947
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/specimens/89bb4e20-add1-43d5-ba0d-109effd45a71
+    name: New Request
+    meta:
+      id: req_db30621597f7439f903d59cb184062a7
+      created: 1779517455078
+      modified: 1779517496684
+      isPrivate: false
+      description: ""
+      sortKey: -1779517455078
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "name": "Blue Bokoblin",
+          "region": "Akkala",
+          "dangerLevel": 6,
+          "isFriendly": false
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/specimens/89bb4e20-add1-43d5-ba0d-109effd45a71
+    name: New Request
+    meta:
+      id: req_71137094b1d843ada18b58c933ba8cbb
+      created: 1779517507943
+      modified: 1779517518211
+      isPrivate: false
+      description: ""
+      sortKey: -1779517507943
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/api/specimens/00000000-0000-0000-0000-000000000000
+    name: New Request
+    meta:
+      id: req_d71f914ef6c542058b9eed7295158ec8
+      created: 1779517527034
+      modified: 1779517531857
+      isPrivate: false
+      description: ""
+      sortKey: -1779517527034
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.6.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_a02143b25c30fa3f23e5adacf39adcbd1e20b2f1
+    created: 1779517330945
+    modified: 1779517330945
+environments:
+  name: Base Environment
+  meta:
+    id: env_a02143b25c30fa3f23e5adacf39adcbd1e20b2f1
+    created: 1779517330941
+    modified: 1779517330941
+    isPrivate: false
